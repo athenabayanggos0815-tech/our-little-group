@@ -1,0 +1,103 @@
+	<!DOCTYPE html>
+	<html lang="en">
+	<head>
+	  <meta charset="UTF-8">
+	  <meta name="viewport" content="width=device-width, initial-scale=1">
+	  <title>Our Little Group</title>
+	  <style>
+		<body { box-sizing: border-box; }	
+		body { margin: 0; background: #f5f5fa; color: #303346; font: 15px/1.6 Arial, sans-serif; }
+		.page { width: min(1000px, 90%); margin: auto; }
+		header { padding: 22px 0; display: flex; justify-content: space-between; color: #74768a; font-size: 12px; }
+		.brand { color: #645583; font-weight: bold; letter-spacing: .08em; }
+		.hero { padding: 38px; border-radius: 22px; background: linear-gradient(135deg, #e6e2f5, #e5f0fa); }
+		.eyebrow { color: #81719f; font-size: 11px; font-weight: bold; letter-spacing: .14em; text-transform: uppercase; }
+		h1 { margin: 10px 0; font: 500 clamp(38px, 7vw, 58px)/1.05 Georgia, serif; }
+		.hero p { max-width: 610px; margin-bottom: 0; color: #666b7d; }
+		.section-head { margin: 34px 0 16px; display: flex; align-items: end; justify-content: space-between; }
+		h2 { margin: 4px 0 0; font: 500 27px Georgia, serif; }
+		.section-head p { margin: 0; color: #77798b; font-size: 12px; }
+		.people { display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px; }
+		.person { position: relative; display: flex; flex-direction: column; min-height: 210px; padding: 22px; border: 1px solid #e7e5ee; border-radius: 16px; background: #fff; color: inherit; text-decoration: none; transition: transform .18s, box-shadow .18s; }
+		.person:hover { transform: translateY(-3px); box-shadow: 0 12px 28px #34365312; }
+		.number { color: #9a8db1; font: 12px Consolas, monospace; }
+		.person h3 { margin: 10px 0 3px; font: 500 23px Georgia, serif; }
+		.meta { color: #82759c; font-size: 12px; }
+		.person p { margin: 13px 0 18px; color: #696d7c; font-size: 13px; }
+		.open { margin-top: auto; color: #69568d; font-size: 12px; font-weight: bold; }
+		footer { padding: 22px 0 30px; color: #828393; font-size: 12px; }
+		@media (max-width: 650px) {
+		  .hero { padding: 28px 23px; }
+		  .section-head { align-items: start; flex-direction: column; gap: 5px; }
+		  .people { grid-template-columns: 1fr; }
+		}
+	  </style>
+	</head>
+	<body>
+	  <div class="page">
+		<header>
+		  <a class="brand" href="#top">OUR LITTLE GROUP</a>
+		  <span>Five people · One page</span>
+		</header>
+
+
+			<div class="eyebrow">A group of students</div>
+			<h1>ICT project</h1>
+			<p>a bunch of students from Grade 8 St. Faustina(. ❛ ᴗ ❛.)</p>
+		  </section>
+
+		  <section>
+			<div class="section-head">
+			  <div>
+				<div class="eyebrow">Get to know everyone(*^▽^*)</div>
+				<h2>Meet the people(•ˋ _ ˊ•)</h2>
+			  </div>
+			  <p>Select a card to open their page.</p>
+			</div>
+
+			<div class="people">
+			  <a class="person" href="Athena.html">
+				<span class="number">01</span>
+				<h3>Athena Bayanggos</h3>
+				<div class="meta">Tina(≧∇≦)</div>
+				<p>Likes watching skies</p>
+				<span class="open">View profile ↗</span>
+			  </a>
+
+			  <a class="person" href="Reinnel.html">
+				<span class="number">02</span>
+				<h3>Reinnel Villasan</h3>
+				<div class="meta">Gold(┬┬﹏┬┬)</div>
+				<p>Likes playing Chess</p>
+				<span class="open">View profile ↗</span>
+			  </a>
+
+			  <a class="person" href="Jam.html">
+				<span class="number">03</span>
+				<h3>Jam Dalinoc</h3>
+				<div class="meta">Jamorant(. ❛ ᴗ ❛.)</div>
+				<p>Enjoys sleeping</p>
+				<span class="open">View profile ↗</span>
+			  </a>
+
+			  <a class="person" href="Princess.html">
+				<span class="number">04</span>
+				<h3>Princess Aglipay</h3>
+				<div class="meta">Incess(•ˋ _ ˊ•)</div>
+				<p>Loves drawing random pictures</p>
+				<span class="open">View profile ↗</span>
+			  </a>
+
+			  <a class="person" href="Mark.html">
+				<span class="number">05</span>
+				<h3>Mark Belonta</h3>
+				<div class="meta">Kalbo(*^▽^*)</div>
+				<p>Loves playing basketball</p>
+				<span class="open">View profile ↗</span>
+			  </a>
+			</div>
+		  </section>
+		</main>
+	  </div>
+	</body>
+	</html>
